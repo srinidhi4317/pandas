@@ -1,45 +1,62 @@
-# Advanced Pandas Learning Series
+# Pandas for Machine Learning
 
-This repository contains an applied, lesson-by-lesson extension to my completed Pandas foundations. The focus is advanced data manipulation, reliable data preparation, performance, and practical workflows used in data science and machine learning.
+A practical, lesson-by-lesson Pandas reference focused on the skills needed to explore datasets, clean data, create features, and prepare reliable inputs for machine-learning models.
 
-## Learning roadmap
+The Pandas foundations section is included as a reference. The main learning path prioritises ML-relevant skills instead of trying to cover every advanced Pandas feature.
 
-| Day | Topics | Status |
-|---|---|---|
-| 1 | Advanced DataFrame operations, advanced groupby, MultiIndex | Materials added |
-| 2 | Advanced merging, joining, concatenation, and reshaping | Planned |
-| 3 | Missing-data strategies, outlier handling, and data validation | Planned |
-| 4 | Time-series analysis, date handling, and rolling windows | Planned |
-| 5 | Feature engineering for machine learning | Planned |
-| 6 | Preprocessing pipelines and transformations | Planned |
-| 7 | Performance, memory optimisation, and vectorisation | Planned |
-| 8 | Real-world exploratory data analysis project | Planned |
-| 9 | ML dataset preparation project | Planned |
-| 10 | End-to-end Pandas project and revision | Planned |
+## Part 1 — Pandas Basics (reference)
 
-> **Progress rule:** “Materials added” means the lesson files are in the repository. A day should be marked completed only after I study the lessons and finish the exercises.
+These are foundational topics. They are included so the repository contains a complete reference, but they do not need to be studied again if already understood.
 
-## Day 1 — Advanced DataFrame operations
+1. [Series, DataFrame, and data inspection](Pandas-Basics/01-series-dataframe-and-inspection.md)
+2. [Selection, filtering, and sorting](Pandas-Basics/02-selection-filtering-and-sorting.md)
+3. [Missing values, duplicates, and summary statistics](Pandas-Basics/03-cleaning-and-summary-statistics.md)
+4. [GroupBy, merge, and file input/output](Pandas-Basics/04-groupby-merge-and-file-io.md)
+
+## Part 2 — Essential Pandas for ML
+
+| Stage | Topics | Priority | Status |
+|---|---|---|---|
+| 1 | Core DataFrame operations and useful GroupBy patterns | Essential | Materials added |
+| 2 | Merging, joining, concatenation, and practical reshaping | Essential | Planned |
+| 3 | Missing values, duplicates, inconsistent data, and outlier handling | Essential | Planned |
+| 4 | Exploratory data analysis with Pandas: distributions, relationships, and group comparisons | Essential | Planned |
+| 5 | Feature engineering: creating, transforming, and selecting useful columns | Essential | Planned |
+| 6 | Categorical encoding, scaling concepts, and preprocessing with scikit-learn | Essential | Planned |
+| 7 | Train/test preparation, pipelines, and preventing data leakage | Essential | Planned |
+| 8 | Practical ML dataset preparation project | Essential | Planned |
+
+### Optional — learn when a project needs it
+
+- MultiIndex and complex hierarchical indexing.
+- Detailed time-series operations and rolling windows (important for time-dependent datasets).
+- Advanced Pandas performance and memory optimisation.
+- Complex custom `apply()` patterns.
+
+## Existing Day 1 materials
 
 1. [Advanced DataFrame operations](Day-01/01-advanced-dataframe-operations.md)
-2. [Advanced groupby patterns](Day-01/02-advanced-groupby.md)
-3. [MultiIndex: hierarchical indexing](Day-01/03-multiindex.md)
+2. [Advanced GroupBy patterns](Day-01/02-advanced-groupby.md)
+3. [MultiIndex: hierarchical indexing](Day-01/03-multiindex.md) — optional reference topic.
+
+## How this connects to the ML journey
+
+Use Pandas to load and inspect a dataset, understand numeric and categorical columns, investigate distributions and relationships, clean missing or invalid values, engineer features, and prepare the feature matrix and target for an ML workflow.
+
+Important: split data before fitting preprocessing steps. Learn imputation values, scaling parameters, and other transformations from the training data only. Use a scikit-learn Pipeline where appropriate to reduce data leakage.
 
 ## Suggested setup
 
-Use a virtual environment and install Pandas:
-
 ```bash
-python -m pip install pandas
+python -m pip install pandas scikit-learn matplotlib seaborn
 ```
 
-The examples use small in-memory datasets, so no external dataset is required.
+## Study and progress rules
 
-## How to study
+1. Read the concept and understand why it is useful for ML.
+2. Run every example and modify the data yourself.
+3. Complete the exercises before checking solutions.
+4. Mark a stage completed only after studying it and completing its exercises.
+5. Materials being present in GitHub does not mean the stage is completed.
 
-For each lesson:
-1. Read the concept and understand when it is useful.
-2. Type and run the examples yourself.
-3. Change the sample data and observe the output.
-4. Complete the exercises without looking at the solution first.
-5. Ask for a review before marking the lesson complete.
+The examples use small datasets so the concepts can be practised without downloading a dataset.
