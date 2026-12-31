@@ -18,10 +18,10 @@ These are foundational topics. They are included so the repository contains a co
 | Stage | Topics | Priority | Status |
 |---|---|---|---|
 | 1 | Core DataFrame operations and useful GroupBy patterns | Essential | Materials added |
-| 2 | Merging, joining, concatenation, and practical reshaping | Essential | Planned |
+| 2 | Merging, joining, concatenation, and practical reshaping | Essential | Materials added |
 | 3 | Missing values, duplicates, inconsistent data, and outlier handling | Essential | Planned |
-| 4 | Exploratory data analysis with Pandas: distributions, relationships, and group comparisons | Essential | Planned |
-| 5 | Feature engineering: creating, transforming, and selecting useful columns | Essential | Planned |
+| 4 | Exploratory data analysis with Pandas: distributions, relationships, and group comparisons | Essential | Materials added |
+| 5 | Feature engineering: creating, transforming, and selecting useful columns | Essential | Materials added |
 | 6 | Categorical encoding, scaling concepts, and preprocessing with scikit-learn | Essential | Planned |
 | 7 | Train/test preparation, pipelines, and preventing data leakage | Essential | Planned |
 | 8 | Practical ML dataset preparation project | Essential | Planned |
@@ -32,6 +32,12 @@ These are foundational topics. They are included so the repository contains a co
 - Detailed time-series operations and rolling windows (important for time-dependent datasets).
 - Advanced Pandas performance and memory optimisation.
 - Complex custom `apply()` patterns.
+
+## Day 2 materials
+
+1. [Merging, joining, and concatenation](Day-02/01-merging-joining-and-concatenation.md)
+2. [Exploratory data analysis with Pandas](Day-02/02-exploratory-data-analysis-with-pandas.md)
+3. [Feature engineering with Pandas](Day-02/03-feature-engineering-with-pandas.md)
 
 ## Existing Day 1 materials
 
