@@ -19,7 +19,7 @@ These are foundational topics. They are included so the repository contains a co
 |---|---|---|---|
 | 1 | Core DataFrame operations and useful GroupBy patterns | Essential | Materials added |
 | 2 | Merging, joining, concatenation, and practical reshaping | Essential | Materials added |
-| 3 | Missing values, duplicates, inconsistent data, and outlier handling | Essential | Planned |
+| 3 | Missing values, duplicates, inconsistent data, and outlier handling | Essential | Materials added |
 | 4 | Exploratory data analysis with Pandas: distributions, relationships, and group comparisons | Essential | Materials added |
 | 5 | Feature engineering: creating, transforming, and selecting useful columns | Essential | Materials added |
 | 6 | Categorical encoding, scaling concepts, and preprocessing with scikit-learn | Essential | Planned |
@@ -31,7 +31,12 @@ These are foundational topics. They are included so the repository contains a co
 - MultiIndex and complex hierarchical indexing.
 - Detailed time-series operations and rolling windows (important for time-dependent datasets).
 - Advanced Pandas performance and memory optimisation.
-- Complex custom `apply()` patterns.
+- Complex custom apply() patterns.
+
+## Day 3 materials
+
+1. [Missing values and imputation](Day-03/01-missing-values-and-imputation.md)
+2. [Duplicates and inconsistent data](Day-03/02-duplicates-and-inconsistent-data.md)
 
 ## Day 2 materials
 
@@ -53,9 +58,7 @@ Important: split data before fitting preprocessing steps. Learn imputation value
 
 ## Suggested setup
 
-```bash
-python -m pip install pandas scikit-learn matplotlib seaborn
-```
+    python -m pip install pandas scikit-learn matplotlib seaborn
 
 ## Study and progress rules
 
